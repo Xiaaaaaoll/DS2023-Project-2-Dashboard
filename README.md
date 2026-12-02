@@ -2,9 +2,9 @@
 
 DS 2023 Project 2 dashboard (Video Game Group).
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Xiaaaaaoll/DS2023-Project-2-Dashbaord/HEAD?urlpath=voila%2Frender%2Fdashboard.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Xiaaaaaoll/DS2023-Project-2-Dashboard/HEAD?urlpath=voila%2Frender%2Fdashboard.ipynb)
 
-**Live dashboard:** https://mybinder.org/v2/gh/Xiaaaaaoll/DS2023-Project-2-Dashbaord/HEAD?urlpath=voila%2Frender%2Fdashboard.ipynb
+**Live dashboard:** https://mybinder.org/v2/gh/Xiaaaaaoll/DS2023-Project-2-Dashboard/HEAD?urlpath=voila%2Frender%2Fdashboard.ipynb
 (the first launch can take a few minutes while Binder builds the environment)
 
 An interactive Voilà dashboard that explores how platforms, regions, reviews and publishers relate to
